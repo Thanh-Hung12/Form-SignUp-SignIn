@@ -1,0 +1,148 @@
+/* Base styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* BEM Block: signup */
+.signup {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
+
+.signup__left {
+    width: 50%;
+    background-color: #fff;
+    padding: 100px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.signup__form {
+    width: 100%;
+    max-width: 400px;
+}
+
+.signup__title {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 30px;
+    text-align: center;
+    color: #2c2c2c;
+}
+
+.signup__input-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    background-color: #f2edff;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.signup__icon {
+    margin-right: 10px;
+    font-size: 18px;
+    color: #7a5af8;
+}
+
+.signup__input {
+    border: none;
+    background: transparent;
+    outline: none;
+    width: 100%;
+    font-size: 16px;
+}
+
+.signup__button {
+    width: fit-content;
+    padding: .85em 4em;
+    background-color: #7a5af8;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+    margin: 0 auto;
+    display: flex;
+}
+
+.signup__button:hover {
+    background-color: #684ed6;
+}
+
+.signup__login-text {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #333;
+}
+
+.signup__login-link {
+    color: #7a5af8;
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+.signup__right {
+    width: 50%;
+    background-image: url('https://js-form-authentication.vercel.app/background.jpg');
+    background-size: cover;
+    background-position: center;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.signup__input-group {
+    border: 1px solid transparent;
+    transition: border 0.3s ease;
+}
+
+.signup__input-group:hover {
+    border: 1px solid #7a5af8;
+}
+
+.signup__button:hover {
+    background-color: #2E2B41;
+}
+
+#message-error {
+    text-align: center;
+    color: red;
+    margin-bottom: 10px;
+}
+
+.incorrect {
+    border: 1px solid red !important;
+}
+
+#message-error-login {
+    text-align: center;
+    color: red;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+    .signup__left {
+        width: 100%;
+    }
+
+    .signup__right {
+        display: none;
+    }
+}

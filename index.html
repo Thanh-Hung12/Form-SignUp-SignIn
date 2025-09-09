@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Signup Form</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="signup">
+
+        <div class="signup__left">
+            <form class="signup__form" id="signup-form">
+                <h2 class="signup__title">SIGNUP</h2>
+                <p id="message-error"></p>
+
+                <div class="signup__input-group">
+                    <span class="signup__icon">👤</span>
+                    <input class="signup__input" id="firstname" type="text" placeholder="Firstname" />
+                </div>
+
+                <div class="signup__input-group">
+                    <span class="signup__icon">@</span>
+                    <input class="signup__input" id="email-signup" type="email" placeholder="Email" />
+                </div>
+
+                <div class="signup__input-group">
+                    <span class="signup__icon">🔒</span>
+                    <input class="signup__input" id="password-signup" type="password" placeholder="Password" />
+                </div>
+
+                <div class="signup__input-group">
+                    <span class="signup__icon">🔒</span>
+                    <input class="signup__input" id="repeat-password" type="password" placeholder="Repeat Password" />
+                </div>
+
+                <button class="signup__button" type="submit">SIGNUP</button>
+
+                <p class="signup__login-text">
+                    Already have an Account?
+                    <a href="login.html" class="signup__login-link">login</a>
+                </p>
+            </form>
+        </div>
+        <div class="signup__right"></div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
